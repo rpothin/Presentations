@@ -2,7 +2,7 @@
 
 ## Reporting a Vulnerability
 
-Use [GitHub's private vulnerability reporting](../../security/advisories/new) to report security vulnerabilities confidentially. Do not disclose suspected vulnerabilities in public issues, discussions, or pull requests.
+Use [GitHub's private vulnerability reporting](../../security/advisories/new) to report security vulnerabilities confidentially. Do not disclose suspected vulnerabilities in public discussions or pull requests.
 
 Include the affected component or version, impact, and concise reproduction details. Do not include live credentials, personal information, or customer data.
 
